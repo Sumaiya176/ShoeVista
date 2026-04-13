@@ -28,7 +28,7 @@ const GenInfo = () => {
   return (
     <div className="flex justify-center items-center my-20">
       <ul className="grid gap-4 grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 w-full max-w-screen-lg">
-        {data.map((elem, id) => (
+        {data?.map((elem, id) => (
           <li className="flex flex-col items-center bg-white p-4" key={id}>
             <div className="flex-shrink-0 mb-2">
               <img
@@ -94,6 +94,13 @@ export const Brands = () => {
 
 export const BestSellers = () => {
   const navigate = useNavigate();
+
+  const data = [
+    { src: "/GenInfo/adidas.jpg", name: "Adidas", to: "/search/adidas" },
+    { src: "/GenInfo/nike.png", name: "Nike", to: "/search/nike" },
+    { src: "/GenInfo/skechers.jpg", name: "Skechers", to: "/search/skechers" },
+    { src: "/GenInfo/puma.jpg", name: "Puma", to: "/search/puma" },
+  ];
 
   return (
     <div className="flex flex-col items-center my-16 w-full">
